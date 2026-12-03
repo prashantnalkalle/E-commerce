@@ -67,16 +67,20 @@ const productSchema = new mongoose.Schema({
         default: false
     },
     description: {
-        type: String
+        type: String,
+        required:true
     },
     product_rating: {
-        type: String
+        type: String,
+        required:true
     },
     overall_rating: {
-        type: String
+        type: String,
+        required:true
     },
     brand: {
-        type: String
+        type: String,
+        required:true
     },
     product_specifications: [{
         key: {
